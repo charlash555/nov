@@ -1,6 +1,14 @@
 first line
 <<<<<<< HEAD
+<<<<<<< HEAD
 2nd line
 =======
 second line
+third line
+>>>>>>> 827e4dd (third)
+=======
+second line
+third line
+fourth line
+fifth line
 >>>>>>> dev
